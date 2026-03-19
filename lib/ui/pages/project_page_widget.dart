@@ -42,7 +42,16 @@ class ProjectPageWidget extends StatelessWidget {
             projectDescription: "Bible reader application with offline support to deliver a smooth reading and study experience across mobile and web platforms.",
             projectLink: "https://github.com/shelbyetienne-compsci/Shelby-Bible-App",
             languageList: ["Flutter", "Dart", "Firebase", "API", "SQL", "Riverpod"],
-          )
+          ),
+          ProjectWidget(
+            imagePath: "assets/images/shelby_wordlet.png",
+            projectName: "Wordlet Game",
+            projectYear: "2022",
+            projectRole: "My version of the NY Times Wordle game.",
+            projectDescription: "Wordle game that allows you to challenge yourself with different length words, with a retro feel.",
+            projectLink: "https://github.com/shelbyetienne-compsci/ShelbyWordle",
+            languageList: ["Android", "Kotlin", "XML"],
+          ),
         ],
       ),
     );
