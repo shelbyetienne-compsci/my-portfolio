@@ -1,6 +1,12 @@
 # my_portfolio
 
-A new Flutter project.
+https://shelbyetienne.dev/
+
+## Images
+
+<p>
+  <img src="assets/images/app_image.png" height="450" alt="Website Image"/>
+</p>
 
 ## Getting Started
 
