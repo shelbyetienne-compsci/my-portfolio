@@ -24,7 +24,7 @@ class FooterWidget extends StatelessWidget {
             children: [
               InkWell(
                 onTap: () {
-                  _launchUrl("https://github.com/shelbyetienne-compsci");
+                  _launchUrl("https://www.linkedin.com/in/shelb23/");
                 },
                 borderRadius: BorderRadius.circular(30),
                 child: Image.asset(
@@ -35,7 +35,7 @@ class FooterWidget extends StatelessWidget {
               SizedBox(width: 16),
               InkWell(
                 onTap: () {
-                  _launchUrl("https://www.linkedin.com/in/shelb23/");
+                  _launchUrl("https://github.com/shelbyetienne-compsci");
                 },
                 borderRadius: BorderRadius.circular(30),
                 child: Image.asset(
