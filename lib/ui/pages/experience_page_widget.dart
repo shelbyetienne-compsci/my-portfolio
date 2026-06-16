@@ -14,10 +14,20 @@ class ExperiencePageWidget extends StatelessWidget {
     return PageWidget(
       header: "Experience",
       sectionKey: sectionKey,
-      needsMaxConstraint: true,
+      needsMaxConstraint: false,
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
+          ExperienceWidget(
+            imagePath: "assets/images/v_logo_animated.png",
+            company: "Vanguard",
+            position: "Application Engineer II",
+            timeSpent: "2026-Present",
+          ),
+          Container(
+            color: AppColors.border,
+            child: SizedBox(width: screenWidth * 0.6, height: 1),
+          ),
           ExperienceWidget(
             imagePath: "assets/images/youversion.png",
             company: "YouVersion",
